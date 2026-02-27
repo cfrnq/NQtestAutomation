@@ -1,0 +1,18 @@
+{
+  "name": "testpwai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:saucedemo": "playwright test tests/login.spec.js tests/inventory.spec.js tests/cart.spec.js tests/checkout.spec.js tests/logout.spec.js",
+    "test:headed": "playwright test --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.2"
+  }
+}
